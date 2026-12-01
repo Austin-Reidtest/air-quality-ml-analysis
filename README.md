@@ -18,3 +18,8 @@ Specifically, the program performs two predictive modeling tasks:
 Install all dependencies locally via:
 ```bash
 pip install -r requirements.txt
+
+
+## Data Source & Attribution
+This project uses a cleaned version of the **Air Quality** dataset from the UCI Machine Learning Repository, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/):
+- De Vito, S., Massera, E., Piga, M., Martinotto, L., & Di Francia, G. (2008). *On field calibration of an electronic nose for benzene estimation in an urban pollution monitoring scenario*. Sensors and Actuators B: Chemical, 129(2), 750–757. [https://doi.org/10.24432/C59K5F](https://doi.org/10.24432/C59K5F)
