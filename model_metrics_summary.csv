@@ -1,0 +1,5 @@
+Task,Model,Primary_Metric,Secondary_Metric
+Regression,Linear Regression,R2=0.6920,"RMSE=0.7727, MAE=0.4878"
+Regression,Random Forest Regressor,R2=0.7998,"RMSE=0.6229, MAE=0.3956"
+Classification,Logistic Regression,Accuracy=0.7772,Weighted_F1=0.7782
+Classification,Random Forest Classifier,Accuracy=0.8301,Weighted_F1=0.8307
